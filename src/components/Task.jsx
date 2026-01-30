@@ -1,0 +1,24 @@
+import React from 'react'
+import './Task.css'
+
+function Task({task, onToggleDone, onDelete, onEdit}) {
+  return (
+    <div className={`task ${task.done ? 'Done' : ''}`}>
+        <span className={`circle-task ${task.done ? 'circle-done' : ''}`} onClick={onToggleDone}></span>
+        <span className="task-text">
+            {task.done ? <s>{task.text}</s> : task.text}
+        </span>
+        <span className='actions'>
+            <button className="edit-btn" title='Editar' onClick={onEdit}>
+                <i className='bx  bx-edit'></i> 
+            </button>
+            <button className="delete-btn" title='Excluir' onClick={onDelete}>
+                <i className='bx  bx-trash'></i> 
+            </button>
+
+        </span>
+    </div>
+  )
+}
+
+export default Task

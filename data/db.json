@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "text": "Ler um capítulo de um livro",
+      "done": false
+    },
+    {
+      "id": "2",
+      "text": "Estudar React e Javascript",
+      "done": false
+    }
+  ]
+}
